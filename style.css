@@ -176,11 +176,11 @@ HEADER / ABOUT US ↓
 */
 
 h1 {
-    font-size: 32px;
-    font-weight: 600;
+    font-size: 48px;
+    font-weight: 700;
     line-height: 1.25;
     margin-bottom: 24px;
-    text-align: center;
+    text-align: left;
     color: #1a202c;
 }
 
@@ -203,22 +203,22 @@ input {
 
 .header__email--btn {
     height: 48px;
-    
     border-radius: 500px;
-    border: 4px solid #243e63;
+    border: 2px solid #243e63;
     background-color: #6415ff;
     color: #fff;
     font-weight: 700;
     font-size: 16px;
     transition: all 300ms ease;
     cursor: pointer;
+    padding: 0 32px;
 }
 
 .header__email--input {
-    width: 100%;
+    width: 50%;
     border-radius: 500px;
     border: 4px solid #6415ff;
-    color: rgb(36, 62, 99);
+    color: rgb(123, 156, 202);
     font-size: 16px;
     font-weight: 500;
     margin-bottom: 16px;
