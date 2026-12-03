@@ -184,6 +184,16 @@ h1 {
     color: #1a202c;
 }
 
+
+h4 {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 24px;
+    text-align: left;
+    color: #6415ff;
+
+}
 p {
     font-size: 16px;
     font-weight: 400;
@@ -201,7 +211,16 @@ input {
     line-height: 1.5;
 }
 
+.header__emails {
+    position: relative;
+    width: 100%;
+    max-width: 480px;
+}
+
 .header__email--btn {
+    position: absolute;
+    top: 6px;
+    right: 6px;
     height: 48px;
     border-radius: 500px;
     border: 2px solid #243e63;
@@ -215,13 +234,15 @@ input {
 }
 
 .header__email--input {
-    width: 50%;
+    width: 100%;
+    height: 60px;
     border-radius: 500px;
-    border: 4px solid #6415ff;
+    border: 2px solid #e2e8f0;
     color: rgb(123, 156, 202);
     font-size: 16px;
     font-weight: 500;
     margin-bottom: 16px;
+    padding: 0 180px 0 24px;
 }
 
 header .row {
@@ -272,6 +293,25 @@ FEATURES ↓
     flex-direction: column;
     align-items: center;
 }
+
+.section__title {
+    font-size: 40px;
+    font-weight: 850;
+    line-height: 1.25;
+    margin-bottom: 24px;
+    text-align: center;
+    color: #1a202c;
+}
+
+.section__para {
+    max-width: 540px;
+    margin: 0 auto;
+}
+
+.section__para {
+    margin-bottom: 24px;
+}
+
 
 
 /* 
