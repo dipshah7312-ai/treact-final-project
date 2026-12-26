@@ -478,6 +478,19 @@ STEPS ↓
     align-items: center;
 }
 
+.steps__img-wrapper {
+    display: flex;
+    position: relative;
+}
+
+.steps__img {
+    z-index: 2;
+}
+
+img {
+    width: 100%;
+}
+
 
 
 
