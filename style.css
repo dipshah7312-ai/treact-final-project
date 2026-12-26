@@ -527,9 +527,8 @@ img {
 
 .step {
     display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    margin-top: 32px;
+    flex-direction: row;
+    margin-top: 28px;
 }
 
 .step__number {
@@ -537,6 +536,7 @@ img {
     font-size: 36px;
     font-weight: 600;
     line-height: 1;
+    margin-left: 60px;
 }
 
 .step__description {
@@ -576,6 +576,25 @@ VALUES ↓
     justify-content: space-between;
     align-items: center;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 /*
