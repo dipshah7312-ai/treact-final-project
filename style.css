@@ -869,6 +869,14 @@ TESTIMONIALS ↓
     display: flex;
 }
 
+.testimonials__img {
+    width: 50%;
+}
+
+.testimonial__description {
+    width: 50%;
+}
+    
 
 /* 
 
